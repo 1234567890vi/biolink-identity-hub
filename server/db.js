@@ -7,8 +7,20 @@ const __dirname = path.dirname(__filename);
 const DATA_DIR = path.join(__dirname, '../data');
 const DB_FILE = path.join(DATA_DIR, 'db.json');
 
+const PKG_FILE = path.join(__dirname, '../package.json');
+
+const getPackageVersion = () => {
+  try {
+    if (fs.existsSync(PKG_FILE)) {
+      const pkg = JSON.parse(fs.readFileSync(PKG_FILE, 'utf-8'));
+      return pkg.version || '1.0.0';
+    }
+  } catch (e) {}
+  return '1.0.0';
+};
+
 const INITIAL_CONFIG = {
-  app_version: '1.0.0',
+  app_version: getPackageVersion(),
   maintenance_mode: false,
   enabled_themes: ['glassmorphism', 'bento', 'neon', 'minimalist', 'tactile', 'aurora'],
   default_theme: 'glassmorphism',
@@ -177,7 +189,10 @@ class Database {
   }
 
   getConfig() {
-    return this.data.config;
+    return {
+      ...this.data.config,
+      app_version: this.data.config.app_version || getPackageVersion(),
+    };
   }
 
   updateConfig(newConfig) {
