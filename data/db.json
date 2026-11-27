@@ -1,0 +1,156 @@
+{
+  "config": {
+    "app_version": "1.0.0",
+    "maintenance_mode": false,
+    "enabled_themes": [
+      "glassmorphism",
+      "bento",
+      "neon",
+      "minimalist",
+      "tactile",
+      "aurora"
+    ],
+    "default_theme": "glassmorphism",
+    "announcement_text": ""
+  },
+  "profiles": [
+    {
+      "username": "demo",
+      "displayName": "Alexander Vance",
+      "bio": "Founding Partner & Architect @ NeuralStudio. Exploring generative algorithms, tactile interfaces & modern aesthetics.",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80",
+      "avatarGlow": true,
+      "verified": true,
+      "verifiedStyle": "gold",
+      "theme": "glassmorphism",
+      "accentColor": "#3B82F6",
+      "layout": "classic",
+      "darkMode": true,
+      "views": 1241,
+      "links": [
+        {
+          "id": "link_1",
+          "title": "NeuralStudio Flagship Portfolio",
+          "subtitle": "Selected works, spatial computing & high-end hardware",
+          "url": "https://neuralstudio.design",
+          "icon": "website",
+          "featured": true,
+          "active": true,
+          "clicks": 582
+        },
+        {
+          "id": "link_2",
+          "title": "X / Twitter Updates",
+          "subtitle": "Thoughts on digital identity & generative design",
+          "url": "https://x.com/alexandervance",
+          "icon": "x",
+          "featured": false,
+          "active": true,
+          "clicks": 341
+        },
+        {
+          "id": "link_3",
+          "title": "GitHub Repositories",
+          "subtitle": "Open-source design tokens & GPU-accelerated shaders",
+          "url": "https://github.com/alexandervance",
+          "icon": "github",
+          "featured": false,
+          "active": true,
+          "clicks": 220
+        },
+        {
+          "id": "link_4",
+          "title": "LinkedIn Executive Network",
+          "subtitle": "Advisory, investments & private partnerships",
+          "url": "https://linkedin.com/in/alexandervance",
+          "icon": "linkedin",
+          "featured": false,
+          "active": true,
+          "clicks": 97
+        }
+      ],
+      "updatedAt": "2026-11-27T18:53:58.580Z"
+    },
+    {
+      "username": "sami",
+      "displayName": "سامي المنصوري",
+      "bio": "مستشار هوية رقمية وتصميم منتجات تقنية فاخرة. شغوف بالواجهات التفاعلية ثلاثية الأبعاد والتجارب الحسية المعاصرة.",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=80",
+      "avatarGlow": true,
+      "verified": true,
+      "verifiedStyle": "blue",
+      "theme": "aurora",
+      "accentColor": "#10B981",
+      "layout": "bento",
+      "darkMode": true,
+      "views": 890,
+      "links": [
+        {
+          "id": "link_s1",
+          "title": "المنصة الشخصية والاستشارات",
+          "subtitle": "حجز استشارة استراتيجية وتطوير الهوية الرقمية",
+          "url": "https://sami-mansouri.me",
+          "icon": "website",
+          "featured": true,
+          "active": true,
+          "clicks": 412
+        },
+        {
+          "id": "link_s2",
+          "title": "واتساب المباشر للأعمال",
+          "subtitle": "تواصل فوري للشراكات والمشاريع الكبرى",
+          "url": "https://wa.me/966500000000",
+          "icon": "whatsapp",
+          "featured": false,
+          "active": true,
+          "clicks": 285
+        },
+        {
+          "id": "link_s3",
+          "title": "حساب إكس / تويتر",
+          "subtitle": "مقالات ورؤى دورية في التقنية والتصميم الرقمي",
+          "url": "https://x.com/sami_mansouri",
+          "icon": "x",
+          "featured": false,
+          "active": true,
+          "clicks": 193
+        },
+        {
+          "id": "link_s4",
+          "title": "قناة التلغرام الحصرية",
+          "subtitle": "موارد وملفات تصميم مفتوحة المصدر",
+          "url": "https://t.me/sami_design",
+          "icon": "telegram",
+          "featured": false,
+          "active": true,
+          "clicks": 140
+        }
+      ],
+      "updatedAt": "2026-11-27T18:53:58.585Z"
+    },
+    {
+      "verifiedStyle": "gold",
+      "accentColor": "#D4AF37",
+      "username": "royallux",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400",
+      "bio": "Elite digital identity hub testing live creation",
+      "theme": "neon",
+      "links": [
+        {
+          "id": "link_lux_1",
+          "clicks": 0,
+          "active": true,
+          "featured": true,
+          "icon": "website",
+          "title": "Official Flagship",
+          "url": "https://example.com"
+        }
+      ],
+      "verified": true,
+      "layout": "bento",
+      "displayName": "Royal Luxury Hub",
+      "views": 1,
+      "updatedAt": "2026-11-27T18:55:08.517Z"
+    }
+  ]
+}
