@@ -1,6 +1,6 @@
 {
   "config": {
-    "app_version": "1.0.0",
+    "app_version": "1.0.1",
     "maintenance_mode": false,
     "enabled_themes": [
       "glassmorphism",
@@ -26,7 +26,7 @@
       "accentColor": "#3B82F6",
       "layout": "classic",
       "darkMode": true,
-      "views": 1241,
+      "views": 1242,
       "links": [
         {
           "id": "link_1",
@@ -151,6 +151,30 @@
       "displayName": "Royal Luxury Hub",
       "views": 1,
       "updatedAt": "2026-11-27T18:55:08.517Z"
+    },
+    {
+      "verifiedStyle": "emerald",
+      "accentColor": "#10B981",
+      "username": "samivip",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400",
+      "bio": "?????? ?????? ??????? ????????? ???????",
+      "theme": "aurora",
+      "links": [
+        {
+          "id": "sami_live_1",
+          "clicks": 0,
+          "active": true,
+          "featured": true,
+          "icon": "website",
+          "title": "?????? ?????? ???????????",
+          "url": "https://sami-mansouri.me"
+        }
+      ],
+      "verified": true,
+      "layout": "bento",
+      "displayName": "???? ???????? VIP",
+      "views": 1,
+      "updatedAt": "2026-11-27T19:02:03.930Z"
     }
   ]
 }
