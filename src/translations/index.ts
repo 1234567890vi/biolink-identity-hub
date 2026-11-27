@@ -88,15 +88,6 @@ export const translations = {
     update_available: 'New Version Available',
     update_desc: 'An update has been published. Click to reload with the latest improvements.',
     reload_now: 'Update Now',
-
-    // Admin
-    admin_title: 'System & Admin Control',
-    admin_pin: 'Admin Security PIN',
-    verify_pin: 'Unlock Control',
-    total_profiles: 'Total Profiles',
-    total_views: 'Total Views',
-    total_clicks: 'Total Clicks',
-    actions: 'Actions',
   },
   ar: {
     app_title: 'منصة الروابط التعريفية',
@@ -187,14 +178,5 @@ export const translations = {
     update_available: 'تحديث جديد متوفر',
     update_desc: 'تم إصدار تحديث للنظام. انقر للتحديث الفوري والاستفادة من أحدث التحسينات.',
     reload_now: 'تحديث الآن',
-
-    // Admin
-    admin_title: 'لوحة التحكم الإدارية',
-    admin_pin: 'رمز الأمان PIN',
-    verify_pin: 'فتح لوحة التحكم',
-    total_profiles: 'إجمالي الملفات',
-    total_views: 'إجمالي الزيارات',
-    total_clicks: 'إجمالي النقرات',
-    actions: 'الإجراءات',
   },
 };

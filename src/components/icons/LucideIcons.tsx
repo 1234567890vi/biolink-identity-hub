@@ -37,6 +37,13 @@ const createLucideIcon = (
   return Icon;
 };
 
+export const Bell = createLucideIcon('Bell', (
+  <>
+    <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
+    <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
+  </>
+));
+
 export const Camera = createLucideIcon('Camera', (
   <>
     <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
@@ -305,3 +312,26 @@ export const ShieldAlert = createLucideIcon('ShieldAlert', (
     <path d="M12 16h.01" />
   </>
 ));
+
+export const PauseCircle = createLucideIcon('PauseCircle', (
+  <>
+    <circle cx="12" cy="12" r="10" />
+    <line x1="10" x2="10" y1="15" y2="9" />
+    <line x1="14" x2="14" y1="15" y2="9" />
+  </>
+));
+
+export const Lock = createLucideIcon('Lock', (
+  <>
+    <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+  </>
+));
+
+export const ArrowRight = createLucideIcon('ArrowRight', (
+  <>
+    <path d="M5 12h14" />
+    <path d="m12 5 7 7-7 7" />
+  </>
+));
+

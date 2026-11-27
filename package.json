@@ -1,16 +1,21 @@
 {
   "name": "biolink-hub",
   "private": true,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build-admin": "vite build --config admin-app/vite.config.ts",
+    "build-all": "vite build && vite build --config admin-app/vite.config.ts",
     "lint": "tsc --noEmit",
     "preview": "vite preview",
     "server": "node server/index.js",
     "start": "node server/index.js",
-    "deploy-update": "node scripts/deploy-update.js"
+    "deploy-public": "node scripts/deploy-public.js",
+    "deploy-admin": "node scripts/deploy-admin.js",
+    "deploy-all": "node scripts/deploy-all.js",
+    "deploy-update": "node scripts/deploy-all.js"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.4",

@@ -1,7 +1,11 @@
 {
   "config": {
-    "app_version": "1.0.1",
-    "maintenance_mode": false,
+    "app_version": "1.0.2",
+    "project_enabled": true,
+    "pause_links_when_project_stopped": false,
+    "all_links_enabled": true,
+    "maintenance_message_en": "Project is temporarily paused for scheduled maintenance. Please check back shortly.",
+    "maintenance_message_ar": "المنصة متوقفة مؤقتاً لأعمال الصيانة المجدولة. يرجى العودة لاحقاً.",
     "enabled_themes": [
       "glassmorphism",
       "bento",
@@ -11,8 +15,43 @@
       "aurora"
     ],
     "default_theme": "glassmorphism",
-    "announcement_text": ""
+    "announcement_text": "",
+    "maintenance_mode": false
   },
+  "vip_codes": [
+    {
+      "code": "VIP-DJJ3-4N7P",
+      "client_label": "General VIP Pass",
+      "usage_limit": 1,
+      "times_used": 1,
+      "status": "used",
+      "expires_at": null,
+      "created_at": "2026-11-27T20:37:45.582Z",
+      "linked_profiles": [
+        "viptestuser"
+      ]
+    },
+    {
+      "code": "VIP-GOLD-7777",
+      "client_label": "Executive Reviewer (Test Code)",
+      "usage_limit": 10,
+      "times_used": 0,
+      "status": "active",
+      "expires_at": null,
+      "created_at": "2026-11-27T20:26:12.733Z",
+      "linked_profiles": []
+    },
+    {
+      "code": "VIP-8K4M-9X2P",
+      "client_label": "Alpha VIP Partner",
+      "usage_limit": 1,
+      "times_used": 0,
+      "status": "active",
+      "expires_at": null,
+      "created_at": "2026-11-27T20:26:12.736Z",
+      "linked_profiles": []
+    }
+  ],
   "profiles": [
     {
       "username": "demo",
@@ -21,22 +60,22 @@
       "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80",
       "avatarGlow": true,
       "verified": true,
-      "verifiedStyle": "gold",
-      "theme": "glassmorphism",
-      "accentColor": "#3B82F6",
-      "layout": "classic",
+      "verifiedStyle": "emerald",
+      "theme": "bento",
+      "accentColor": "#10B981",
+      "layout": "bento",
       "darkMode": true,
-      "views": 1242,
+      "views": 1243,
       "links": [
         {
           "id": "link_1",
           "title": "NeuralStudio Flagship Portfolio",
           "subtitle": "Selected works, spatial computing & high-end hardware",
           "url": "https://neuralstudio.design",
-          "icon": "website",
+          "icon": "instagram",
           "featured": true,
           "active": true,
-          "clicks": 582
+          "clicks": 583
         },
         {
           "id": "link_2",
@@ -63,13 +102,15 @@
           "title": "LinkedIn Executive Network",
           "subtitle": "Advisory, investments & private partnerships",
           "url": "https://linkedin.com/in/alexandervance",
-          "icon": "linkedin",
+          "icon": "facebook",
           "featured": false,
           "active": true,
           "clicks": 97
         }
       ],
-      "updatedAt": "2026-11-27T18:53:58.580Z"
+      "updatedAt": "2026-11-27T21:27:55.922389+00:00",
+      "status": "active",
+      "unique_visitors": 970
     },
     {
       "username": "sami",
@@ -126,7 +167,9 @@
           "clicks": 140
         }
       ],
-      "updatedAt": "2026-11-27T18:53:58.585Z"
+      "updatedAt": "2026-11-27T18:53:58.585Z",
+      "status": "active",
+      "unique_visitors": 695
     },
     {
       "verifiedStyle": "gold",
@@ -150,7 +193,9 @@
       "layout": "bento",
       "displayName": "Royal Luxury Hub",
       "views": 1,
-      "updatedAt": "2026-11-27T18:55:08.517Z"
+      "updatedAt": "2026-11-27T18:55:08.517Z",
+      "status": "active",
+      "unique_visitors": 1
     },
     {
       "verifiedStyle": "emerald",
@@ -174,7 +219,175 @@
       "layout": "bento",
       "displayName": "???? ???????? VIP",
       "views": 1,
-      "updatedAt": "2026-11-27T19:02:03.930Z"
+      "updatedAt": "2026-11-27T19:02:03.930Z",
+      "status": "active",
+      "unique_visitors": 1
+    },
+    {
+      "username": "abdjalile",
+      "displayName": "BAKKARA MOHEMAD ABD JALILE",
+      "bio": "Founding Partner & Architect @ NeuralStudio. Exploring generative algorithms, tactile interfaces & modern aesthetics.",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80",
+      "avatarGlow": true,
+      "verified": false,
+      "verifiedStyle": "gold",
+      "theme": "tactile",
+      "accentColor": "#E2E8F0",
+      "layout": "bento",
+      "darkMode": true,
+      "views": 1,
+      "links": [
+        {
+          "id": "link_1795807088534",
+          "title": "رابط جديد",
+          "subtitle": "https://www.snapchat.com/add/abdjalile_13?share_id=vNHt-Iuxa4A&locale=fr-FR",
+          "url": "https://",
+          "icon": "snapchat",
+          "featured": true,
+          "active": true,
+          "clicks": 0
+        },
+        {
+          "id": "link_1",
+          "title": "NeuralStudio Flagship Portfolio",
+          "subtitle": "Selected works, spatial computing & high-end hardware",
+          "url": "tlemceni.000",
+          "icon": "tiktok",
+          "featured": true,
+          "active": true,
+          "clicks": 0
+        },
+        {
+          "id": "link_2",
+          "title": "X / Twitter Updates",
+          "subtitle": "Thoughts on digital identity & generative design",
+          "url": "0659087568",
+          "icon": "whatsapp",
+          "featured": true,
+          "active": true,
+          "clicks": 0
+        },
+        {
+          "id": "link_3",
+          "title": "GitHub Repositories",
+          "subtitle": "Open-source design tokens & GPU-accelerated shaders",
+          "url": "https://github.com/alexandervance",
+          "icon": "facebook",
+          "featured": true,
+          "active": true,
+          "clicks": 0
+        },
+        {
+          "id": "link_4",
+          "title": "LinkedIn Executive Network",
+          "subtitle": "Advisory, investments & private partnerships",
+          "url": "https://linkedin.com/in/alexandervance",
+          "icon": "instagram",
+          "featured": true,
+          "active": true,
+          "clicks": 0
+        }
+      ],
+      "updatedAt": "2026-11-27T19:20:11.714Z",
+      "status": "active",
+      "unique_visitors": 1
+    },
+    {
+      "username": "viptestuser",
+      "displayName": "VIP Tester",
+      "bio": "Verified VIP user",
+      "theme": "glassmorphism",
+      "links": [],
+      "views": 1,
+      "unique_visitors": 1,
+      "status": "active",
+      "updatedAt": "2026-11-27T20:38:23.353Z"
+    }
+  ],
+  "analytics": {
+    "project_views": 3144,
+    "project_unique_visitors": 2451,
+    "visitor_hashes": {
+      "profile_viptestuser_2026-11-27": [
+        "0538b90e3d68a3aa"
+      ],
+      "2026-11-27": [
+        "c4220191f2f69bc0"
+      ]
+    },
+    "daily_history": [
+      {
+        "date": "2026-11-21",
+        "views": 332,
+        "uniques": 249,
+        "clicks": 158
+      },
+      {
+        "date": "2026-11-22",
+        "views": 395,
+        "uniques": 296,
+        "clicks": 176
+      },
+      {
+        "date": "2026-11-23",
+        "views": 317,
+        "uniques": 238,
+        "clicks": 194
+      },
+      {
+        "date": "2026-11-24",
+        "views": 281,
+        "uniques": 211,
+        "clicks": 212
+      },
+      {
+        "date": "2026-11-25",
+        "views": 391,
+        "uniques": 293,
+        "clicks": 230
+      },
+      {
+        "date": "2026-11-26",
+        "views": 479,
+        "uniques": 359,
+        "clicks": 248
+      },
+      {
+        "date": "2026-11-27",
+        "views": 444,
+        "uniques": 316,
+        "clicks": 266
+      }
+    ]
+  },
+  "sub_admins": [
+    {
+      "id": "sub_1",
+      "username": "moderator_1",
+      "name": "Alex Vance (Regional Ops)",
+      "role": "editor",
+      "status": "active",
+      "permissions": {
+        "can_edit_switches": true,
+        "can_manage_vip": true,
+        "can_manage_profiles": true,
+        "can_view_analytics": true
+      },
+      "created_at": "2026-11-27T21:14:16.106417+00:00"
+    },
+    {
+      "id": "sub_2",
+      "username": "viewer_1",
+      "name": "Sarah Chen (Analytics Review)",
+      "role": "analyst",
+      "status": "active",
+      "permissions": {
+        "can_edit_switches": false,
+        "can_manage_vip": false,
+        "can_manage_profiles": false,
+        "can_view_analytics": true
+      },
+      "created_at": "2026-11-27T21:14:16.106452+00:00"
     }
   ]
 }

@@ -33,6 +33,7 @@ import { QRCodeModal } from './QRCodeModal';
 interface BuilderViewProps {
   initialProfile: Profile;
   lang: 'en' | 'ar';
+  vipToken?: string;
   onPublishSuccess?: (publishedUrl: string, profile: Profile) => void;
 }
 
@@ -73,6 +74,7 @@ const THEMES: { id: ThemeType; nameKey: string; desc: string }[] = [
 export const BuilderView: React.FC<BuilderViewProps> = ({
   initialProfile,
   lang,
+  vipToken,
   onPublishSuccess,
 }) => {
   const t = translations[lang];
@@ -168,10 +170,12 @@ export const BuilderView: React.FC<BuilderViewProps> = ({
     setPublishMessage(null);
 
     try {
+      const token = vipToken || sessionStorage.getItem('biolink_vip_token') || '';
       const res = await fetch(`/api/profiles?current=${initialProfile.username}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
+          'x-vip-token': token,
         },
         body: JSON.stringify(profile),
       });
